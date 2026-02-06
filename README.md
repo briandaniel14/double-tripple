@@ -33,6 +33,7 @@ For this system to work, one has to make 2 adjustments:
 Let's see the major shape, starting from the 7th on the low E string:
 
 ```
+LLRRD Major
 ┌───────────────────────────────────┐
 │  String                     Shape │
 │  -------------------------------  │
@@ -54,6 +55,7 @@ This pattern **LLRRD** holds for _every_ scale position - it simply rotates depe
 For example the minor shape of starting on the 6th follows the pattern **RRDLL**, starting on the **1st R**
 
 ```
+RRDLL Minor
 ┌───────────────────────────────────┐
 │  String                     Shape │
 │  -------------------------------  │
@@ -70,7 +72,7 @@ For example the minor shape of starting on the 6th follows the pattern **RRDLL**
 └───────────────────────────────────┘
 ```
 
-Lets now explore the 3 other rotations we haven't seen yet. So far we've looked at **LLRRD** starting with the **1st L** and **RRDLL** starting with the **first R** therefore starting on the remaining three letters:
+Lets now explore the 3 other rotations we haven't seen yet. So far we've looked at **LLRRD** starting with the **1st L** and **RRDLL** starting with the **1st R** therefore starting on the remaining three letters:
 
 - D: DLLRR
 - 2nd R: RDLLR
@@ -81,6 +83,7 @@ This results in the following scales:
 **DLLRR**, starting on the 5th, giving you the Mixolydian mode:
 
 ```
+DLLRR Mixolydian
 ┌───────────────────────────────────┐
 │  String                     Shape │
 │  -------------------------------  │
@@ -100,6 +103,7 @@ This results in the following scales:
 **RDLLR**, starting on the 2nd, giving you the Dorian mode
 
 ```
+RDLLR Dorian
 ┌───────────────────────────────────┐
 │  String                     Shape │
 │  -------------------------------  │
@@ -116,9 +120,10 @@ This results in the following scales:
 └───────────────────────────────────┘
 ```
 
-**LRRDL**, starting on the 3rd (E), giving you the Phrygian mode
+**LRRDL**, starting on the 3rd, giving you the Phrygian mode
 
 ```
+LRRDL Phrygian
 ┌───────────────────────────────────┐
 │  String                     Shape │
 │  -------------------------------  │
@@ -139,22 +144,24 @@ This results in the following scales:
 
 ## Scale Degrees by Shape
 
-One of the most useful things about this system is that each of the 5 letters always have the exact same degrees of the key in them. For this to make sense we need to recognize that the two L and R shapes can be disambiguated into the bottom L/R and the top L/R, while having a single unique D. Each of these shapes will always have the following notes:
+One of the most useful things about this system is that each of the 5 letters always have the exact same degrees of the key in them. For this to make sense we need to recognize that the two L and two R shapes can be seperated into the bottom L/R and the top L/R, while having a single unique D. Each of these shapes will always have the following notes:
 
 ```
-Scale Degrees by shape
+Scale Degrees by shape in the major scale (LLRRD)
 ┌─────────────┬───────────────┬────────────────────────┐
-│   Shape     │   Position    │     Scale Degrees      │
+│   Shape     │  Position     │     Key degrees        │
 ├─────────────┼───────────────┼────────────────────────┤
-│   D         │   (unique)    │     5 ─ 6              │
-│   R         │   Top         │     2 ─ 3 4            │
-│   R         │   Bottom      │     6 ─ 7 1            │
-│   L         │   Top         │     3 4 ─ 5            │
-│   L         │   Bottom      │     7 1 ─ 2            │
+│   D         │  (unique)     │     5 ─ 6              │
+│   R         │  Top (2nd)    │     2 ─ 3 4            │
+│   R         │  Bottom (1st) │     6 ─ 7 1            │
+│   L         │  Top (2nd)    │     3 4 ─ 5            │
+│   L         │  Bottom (1st  │     7 1 ─ 2            │
 └─────────────┴───────────────┴────────────────────────┘
 ```
 
 Looking back at the major and minor shapes we can see this clearly:
+
+Note L1/R1 represent bottom L/bottom R and L2/R2 represent top L/top R
 
 ```
 Major
@@ -163,13 +170,13 @@ Major
 │  -------------------------------  │
 │  B    ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─    D  │
 │             5       6             │
-│  G    ─ ● ─ ○ ─ ● ─ ● ─ ○ ─    R  │
+│  G    ─ ● ─ ○ ─ ● ─ ● ─ ○ ─    R2 │
 │         2       3   4             │
-│  D    ─ ● ─ ○ ─ ● ─ ● ─ ○ ─    R  │
+│  D    ─ ● ─ ○ ─ ● ─ ● ─ ○ ─    R1 │
 │         6       7   1             │
-│  A    ─ ● ─ ● ─ ○ ─ ● ─ ○ ─    L  │
+│  A    ─ ● ─ ● ─ ○ ─ ● ─ ○ ─    L2 │
 │         3   4       5             │
-│  E    ─ ● ─ ● ─ ○ ─ ● ─ ○ ─    L  │
+│  E    ─ ● ─ ● ─ ○ ─ ● ─ ○ ─    L1 │ 
 │         7   1       2             │
 └───────────────────────────────────┘
 ```
@@ -179,15 +186,15 @@ Minor
 ┌───────────────────────────────────┐
 │  String                     Shape │
 │  -------------------------------  │
-│  B    ─ ○ ─ ● ─ ● ─ ○ ─ ● ─    L  │
+│  B    ─ ○ ─ ● ─ ● ─ ○ ─ ● ─    L2 │
 │             3   4       5         │
-│  G    ─ ● ─ ● ─ ○ ─ ● ─ ○ ─    L  │
+│  G    ─ ● ─ ● ─ ○ ─ ● ─ ○ ─    L1 │
 │         7   1       2             │
 │  D    ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─    D  │
 │             5       6             │
-│  A    ─ ○ ─ ● ─ ○ ─ ● ─ ● ─    R  │
+│  A    ─ ○ ─ ● ─ ○ ─ ● ─ ● ─    R2 │
 │             2       3   4         │
-│  E    ─ ○ ─ ● ─ ○ ─ ● ─ ● ─    R  │
+│  E    ─ ○ ─ ● ─ ○ ─ ● ─ ● ─    R1 │
 │             6       7   1         │
 └───────────────────────────────────┘
 ```
