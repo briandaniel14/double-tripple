@@ -225,7 +225,7 @@ Rule 1: R ↔ L
 - To the left of an L is a R
 - R1 ↔ L1, R2 ↔ L2
 
-This can be seen in the connected minor, major and phrygian (starting on the 3rd) shapes with letter labels on the lowest note of each sequence:
+This can be seen in the connected minor, major and phrygian shapes with letter labels on the lowest note of each sequence:
 
 ```
 Connected minor, major and phrygian shapes
@@ -235,7 +235,7 @@ Connected minor, major and phrygian shapes
 │            L2          D       R2               │
 │  G   ─ ● ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ○ ─  │
 │        L1          R2      L2                   │
-│  D   ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ● ─  │
+│  D   ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ○ ─  │
 │            D       R1      L1                   │
 │  A   ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─  │
 │            R2      L2          D                │
@@ -266,8 +266,6 @@ Rule 5: D ↔ R2
 - To the right of a D is a R2
 - To the left of a R2 is a D
 
----
-
 ## Practice Suggestions
 
 1. **Start with one position**: Play through the Major shape in the LLRRD position, saying the shape letters as you cross each string.
@@ -276,7 +274,7 @@ Rule 5: D ↔ R2
 
 3. **Shift positions**: Move up the neck to the next position and identify the new rotation (RRDLL, LLRRD, then RDLLR etc.).
 
-4. **Notice the degrees**: Use the double to find the 5th and 6th and disambiguate to find bottom Ls (7 1 2) and the other three LRR degrees.
+4. **Notice the degrees**: Use the double to find the 5th and 6th and disambiguate to find L1s (7 1 2) and the other three LRR degrees.
 
 ---
 
