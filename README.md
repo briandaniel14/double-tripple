@@ -208,14 +208,13 @@ You also know that the pattern always goes RDL. Top R -> D -> Bottom L. This can
 
 If you find yourself playing a left tripple how do you know if its a bottom L (**L**LRRD) or a top L (L**L**RRD)? You can figure it out by playing the notes on the string above or below it! 
 
-For example if you play a **L** on a string and find another L on the string above it, then you know that the first one you played was the bottom **L**, **L**L.  
+For example if you play a **L** on a string and find another L on the string above it, then you know that the first one you played was the bottom **L**, **L**L, and the degrees of it's notes in the key are 7 1  2.
 
-On the other hand if you play a **L** and find a D below it then you know it was a bottom L, D**L**.
+On the other hand if you play a **L** and find a R on the string above it then you know it was a top L, **L**R, and the degrees in the key are 3 4  5.
 
-In all cases the degrees of the notes on a bottom L are 7 1 - 2!
-
-
-This same process of disambiguation can be applied to the top L and top / bottom Rs. Becoming familiar with this will be very helpful in orientating you to the degrees of the scale. This helps when trying to play particular degrees of the key when improvising, for example when matching chord changes of a I-IV-V progression. 
+In a similar manner you could also play the string below the **L** in question and depending on if it's a D or a L you would either have bottom **L** (D**L**) or top **L** (L**L**).
+ 
+This same process of disambiguation can also be applied to top / bottom Rs. Becoming familiar with this will be very helpful in orientating you to the degrees of the scale. This helps when trying to play particular degrees of the key when improvising, for example when matching chord changes of a I-IV-V progression. 
 
 ## The Expansion Rules
 
