@@ -220,16 +220,19 @@ This same process of disambiguation can also be applied to top / bottom Rs. Beco
 
 Two simple rules govern how patterns connect horizontally across the fretboard when staying on the same string.
 
-Rule 1: RRL (R → L)
-
+Rule 1: R → L
 - "To the right of a R is an L"
 - When you shift right (up the neck) from a position starting with R, the next position has a L
+- The Inverse is also true (R ← L, to the left of an L is a R)
+- This is true irrespective of if the R is a R1 or R2.
+- R1 → L1, R2 → L2 
 
-RULE 2: LLR (R ← L)  
-- "To the left of an L is a R"  
-- When you shift left (down the neck) from a position starting with L, the previous position has a R
+Rule 2: D → R1
 
-This can be seen by the E and A strings in the connected minor and major shapes:
+Rule 3: 
+
+
+These can be seen in the connected minor and major shapes with letter labels on the lowest note of each sequence:
 
 ```
 Connected minor and major shapes
@@ -237,15 +240,15 @@ Connected minor and major shapes
 │  String                             │
 │  ---------------------------------  │
 │  B   ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ○ ─ ● ─  │
-│            L                        │
+│            L           D            │
 │  G   ─ ● ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─  │
-│        L           R                │
+│        L           R       L        │
 │  D   ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─  │
-│                    R                │
+│            D       R       L        │
 │  A   ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─  │
-│            R                   L    │
-│  E   ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─  │
-│            R                   L    │
+│            R2      L2               │
+│  E   ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─  │
+│            R1      L1          R1                    │
 └─────────────────────────────────────┘
 ```
 
