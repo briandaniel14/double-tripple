@@ -232,24 +232,23 @@ Rule 2: D → R1
 Rule 3: 
 
 
-These can be seen in the connected minor and major shapes with letter labels on the lowest note of each sequence:
+These can be seen in the connected minor, major and phrygian (starting on the 3rd) shapes with letter labels on the lowest note of each sequence:
 
 ```
-Connected minor and major shapes
-┌─────────────────────────────────────┐
-│  String                             │
-│  ---------------------------------  │
-│  B   ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ○ ─ ● ─  │
-│            L           D            │
-│  G   ─ ● ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─  │
-│        L           R       L        │
-│  D   ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─  │
-│            D       R       L        │
-│  A   ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─  │
-│            R2      L2               │
+Connected minor, major and phrygian  shapes
+┌─────────────────────────────────────────────────┐
+│                                                 │
+│  B   ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─  │
+│            L2          D       R2               │
+│  G   ─ ● ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ○ ─  │
+│        L1          R       L2                   │
+│  D   ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ● ─  │
+│            D       R       L1                   │
+│  A   ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ○ ─ ● ─ ○ ─  │
+│            R2      L2          D                │
 │  E   ─ ○ ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─ ● ─ ○ ─ ● ─  │
-│            R1      L1          R1                    │
-└─────────────────────────────────────┘
+│            R1      L1          R2               │
+└─────────────────────────────────────────────────┘
 ```
 
 ---
